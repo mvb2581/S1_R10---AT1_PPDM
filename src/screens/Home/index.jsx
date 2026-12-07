@@ -23,7 +23,7 @@ export default function HomeScreen() {
     <SafeAreaView style={styles.safeArea}>
       <View style={styles.container}>
         <View style={styles.heading}>
-          <Text style={styles.eyebrow}>ALUNO: [Nome completo]</Text>
+          <Text style={styles.eyebrow}>ALUNO: [Miguel Vallim Barbieri]</Text>
           <Text style={styles.eyebrow}>RECURSOS DO DISPOSITIVO</Text>
           <Text style={styles.title}>Escolha uma ferramenta</Text>
           <Text style={styles.subtitle}>Explore sensores e ferramentas do seu aparelho</Text>
